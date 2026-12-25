@@ -1,6 +1,6 @@
 {
-  "name": "Gerador de Texto",
-  "short_name": "Gerador de",
+  "name": "Juntar MDs",
+  "short_name": "Juntar MDs",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
